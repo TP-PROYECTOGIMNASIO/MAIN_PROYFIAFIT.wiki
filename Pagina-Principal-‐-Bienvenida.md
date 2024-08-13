@@ -8,6 +8,9 @@ FIA FIT es una aplicación integral diseñada para optimizar la gestión de gimn
 3. Optimizar la gestión de entrenamientos y planes nutricionales
 4. Facilitar la comunicación entre personal y clientes
 
+Enlaces Rápidos
+
+
 
 
 
