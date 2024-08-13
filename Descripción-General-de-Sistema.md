@@ -1,4 +1,5 @@
 **## Visión general de FIA FIT:**
+
 FIA FIT es una plataforma de gestión integral para gimnasios que abarca desde la administración y ventas hasta la planificación de entrenamientos y nutrición. El sistema está diseñado para mejorar la eficiencia operativa y la experiencia del cliente.
 Características principales:
 
